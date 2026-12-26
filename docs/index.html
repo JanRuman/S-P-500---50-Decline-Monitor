@@ -158,7 +158,7 @@
 
 <h1>Global Stock Decline Monitor — Stocks Down from All-Time High</h1>
 <p class="meta">
-  Generated: <strong>2026-12-25 13:22 UTC</strong> &nbsp;|&nbsp;
+  Generated: <strong>2026-12-26 12:42 UTC</strong> &nbsp;|&nbsp;
   Universe: <strong>S&amp;P 500 · NASDAQ-100 · EURO STOXX 50 · DAX · Custom</strong> &nbsp;|&nbsp;
   Showing stocks down ≥<strong id="metaThreshold">20</strong>% with mkt cap ≥$<strong id="metaCap">1</strong>B &nbsp;|&nbsp;
   Matches: <strong id="metaCount">…</strong>
@@ -186,6 +186,10 @@
     <select id="sectorFilter" onchange="applyFilters()">
       <option value="">All Sectors</option>
       
+      <option value="Aerospace &amp; Defence">Aerospace &amp; Defence</option>
+      
+      <option value="Apparel">Apparel</option>
+      
       <option value="Automotive">Automotive</option>
       
       <option value="Biotech">Biotech</option>
@@ -209,6 +213,8 @@
       <option value="E-Commerce">E-Commerce</option>
       
       <option value="Energy">Energy</option>
+      
+      <option value="Energy technology">Energy technology</option>
       
       <option value="Financial Services">Financial Services</option>
       
@@ -246,8 +252,6 @@
       
       <option value="DAX">DAX</option>
       
-      <option value="EURO STOXX 50">EURO STOXX 50</option>
-      
       <option value="S&amp;P 500">S&amp;P 500</option>
       
     </select>
@@ -266,7 +270,7 @@
   <button class="btn-reset" onclick="resetFilters()">↺ Reset</button>
 </div>
 
-<p class="summary-bar" id="visibleCount">Showing 278 stocks</p>
+<p class="summary-bar" id="visibleCount">Showing 267 stocks</p>
 
 <!-- ── Table ── -->
 <div class="table-wrap">
@@ -286,23 +290,6 @@
     </thead>
     <tbody id="tableBody">
       
-        
-        <tr class="severe"
-            data-sector="Financials"
-            data-exchange="EURO STOXX 50"
-            data-severity="severe"
-            data-decline="99.9"
-            data-cap="122.51">
-          <td><span class="ticker">UCG.MI</span></td>
-          <td>UniCredit</td>
-          <td>Financials</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$81.77</td>
-          <td>$147552.14</td>
-          <td>2000-05-01</td>
-          <td><span class="pct severe">-99.9%</span></td>
-          <td>$122.5B</td>
-        </tr>
         
         <tr class="severe"
             data-sector="Financials"
@@ -543,23 +530,6 @@
         </tr>
         
         <tr class="significant"
-            data-sector="Information Technology"
-            data-exchange="EURO STOXX 50"
-            data-severity="significant"
-            data-decline="74.8"
-            data-cap="43.83">
-          <td><span class="ticker">NOKIA.HE</span></td>
-          <td>Nokia</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$7.75</td>
-          <td>$30.72</td>
-          <td>2000-06-20</td>
-          <td><span class="pct significant">-74.8%</span></td>
-          <td>$43.8B</td>
-        </tr>
-        
-        <tr class="significant"
             data-sector="E-Commerce"
             data-exchange="DAX"
             data-severity="significant"
@@ -761,23 +731,6 @@
           <td>2021-11-19</td>
           <td><span class="pct significant">-69.6%</span></td>
           <td>$81.5B</td>
-        </tr>
-        
-        <tr class="significant"
-            data-sector="Financials"
-            data-exchange="EURO STOXX 50"
-            data-severity="significant"
-            data-decline="69.4"
-            data-cap="26.72">
-          <td><span class="ticker">ADYEN.AS</span></td>
-          <td>Adyen</td>
-          <td>Financials</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$846.40</td>
-          <td>$2766.00</td>
-          <td>2021-08-24</td>
-          <td><span class="pct significant">-69.4%</span></td>
-          <td>$26.7B</td>
         </tr>
         
         <tr class="significant"
@@ -1223,15 +1176,15 @@
         </tr>
         
         <tr class="significant"
-            data-sector="Industrials"
-            data-exchange="EURO STOXX 50"
+            data-sector="Aerospace &amp; Defence"
+            data-exchange="DAX"
             data-severity="significant"
             data-decline="58.1"
             data-cap="38.47">
           <td><span class="ticker">RHM.DE</span></td>
           <td>Rheinmetall</td>
-          <td>Industrials</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
+          <td>Aerospace &amp; Defence</td>
+          <td><span class="exch-tag">DAX</span></td>
           <td>$824.30</td>
           <td>$1968.82</td>
           <td>2025-09-29</td>
@@ -1291,23 +1244,6 @@
         </tr>
         
         <tr class="significant"
-            data-sector="Consumer Discretionary"
-            data-exchange="EURO STOXX 50"
-            data-severity="significant"
-            data-decline="56.6"
-            data-cap="125.96">
-          <td><span class="ticker">RMS.PA</span></td>
-          <td>Hermès</td>
-          <td>Consumer Discretionary</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$1207.00</td>
-          <td>$2781.45</td>
-          <td>2025-02-14</td>
-          <td><span class="pct significant">-56.6%</span></td>
-          <td>$126.0B</td>
-        </tr>
-        
-        <tr class="significant"
             data-sector="Health Care"
             data-exchange="S&amp;P 500"
             data-severity="significant"
@@ -1356,23 +1292,6 @@
           <td>2021-03-02</td>
           <td><span class="pct significant">-55.3%</span></td>
           <td>$44.4B</td>
-        </tr>
-        
-        <tr class="significant"
-            data-sector="Consumer Discretionary"
-            data-exchange="EURO STOXX 50"
-            data-severity="significant"
-            data-decline="54.8"
-            data-cap="183.1">
-          <td><span class="ticker">MC.PA</span></td>
-          <td>LVMH Moët Hennessy Louis Vuitton</td>
-          <td>Consumer Discretionary</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$373.20</td>
-          <td>$825.74</td>
-          <td>2023-04-24</td>
-          <td><span class="pct significant">-54.8%</span></td>
-          <td>$183.1B</td>
         </tr>
         
         <tr class="significant"
@@ -1461,23 +1380,6 @@
         </tr>
         
         <tr class="significant"
-            data-sector="Information Technology"
-            data-exchange="S&amp;P 500"
-            data-severity="significant"
-            data-decline="52.9"
-            data-cap="16.1">
-          <td><span class="ticker">FSLR</span></td>
-          <td>First Solar</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$149.78</td>
-          <td>$318.25</td>
-          <td>2026-06-03</td>
-          <td><span class="pct significant">-52.9%</span></td>
-          <td>$16.1B</td>
-        </tr>
-        
-        <tr class="significant"
             data-sector="Consumer Discretionary"
             data-exchange="S&amp;P 500"
             data-severity="significant"
@@ -1492,6 +1394,23 @@
           <td>2018-01-29</td>
           <td><span class="pct significant">-52.9%</span></td>
           <td>$40.7B</td>
+        </tr>
+        
+        <tr class="significant"
+            data-sector="Information Technology"
+            data-exchange="S&amp;P 500"
+            data-severity="significant"
+            data-decline="52.9"
+            data-cap="16.1">
+          <td><span class="ticker">FSLR</span></td>
+          <td>First Solar</td>
+          <td>Information Technology</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$149.78</td>
+          <td>$318.25</td>
+          <td>2026-06-03</td>
+          <td><span class="pct significant">-52.9%</span></td>
+          <td>$16.1B</td>
         </tr>
         
         <tr class="significant"
@@ -1614,23 +1533,6 @@
         </tr>
         
         <tr class="significant"
-            data-sector="Information Technology"
-            data-exchange="S&amp;P 500"
-            data-severity="significant"
-            data-decline="50.9"
-            data-cap="11.97">
-          <td><span class="ticker">GDDY</span></td>
-          <td>GoDaddy</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$105.16</td>
-          <td>$214.35</td>
-          <td>2025-01-28</td>
-          <td><span class="pct significant">-50.9%</span></td>
-          <td>$12.0B</td>
-        </tr>
-        
-        <tr class="significant"
             data-sector="Energy"
             data-exchange="S&amp;P 500"
             data-severity="significant"
@@ -1645,6 +1547,23 @@
           <td>2024-11-22</td>
           <td><span class="pct significant">-50.9%</span></td>
           <td>$19.3B</td>
+        </tr>
+        
+        <tr class="significant"
+            data-sector="Information Technology"
+            data-exchange="S&amp;P 500"
+            data-severity="significant"
+            data-decline="50.9"
+            data-cap="11.97">
+          <td><span class="ticker">GDDY</span></td>
+          <td>GoDaddy</td>
+          <td>Information Technology</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$105.16</td>
+          <td>$214.35</td>
+          <td>2025-01-28</td>
+          <td><span class="pct significant">-50.9%</span></td>
+          <td>$12.0B</td>
         </tr>
         
         <tr class="significant"
@@ -1716,23 +1635,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Health Care"
-            data-exchange="EURO STOXX 50"
-            data-severity="moderate"
-            data-decline="49.3"
-            data-cap="72.8">
-          <td><span class="ticker">EL.PA</span></td>
-          <td>EssilorLuxottica</td>
-          <td>Health Care</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$158.75</td>
-          <td>$313.30</td>
-          <td>2025-11-12</td>
-          <td><span class="pct moderate">-49.3%</span></td>
-          <td>$72.8B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Information Technology"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -1750,15 +1652,15 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Consumer Discretionary"
-            data-exchange="EURO STOXX 50"
+            data-sector="Apparel"
+            data-exchange="DAX"
             data-severity="moderate"
             data-decline="49.0"
             data-cap="27.5">
           <td><span class="ticker">ADS.DE</span></td>
           <td>Adidas</td>
-          <td>Consumer Discretionary</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
+          <td>Apparel</td>
+          <td><span class="exch-tag">DAX</span></td>
           <td>$162.65</td>
           <td>$318.75</td>
           <td>2021-08-04</td>
@@ -1805,23 +1707,6 @@
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="48.2"
-            data-cap="101.5">
-          <td><span class="ticker">MRNA</span></td>
-          <td>Moderna</td>
-          <td>Health Care</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$250.86</td>
-          <td>$484.47</td>
-          <td>2021-08-09</td>
-          <td><span class="pct moderate">-48.2%</span></td>
-          <td>$101.5B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Health Care"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="48.2"
             data-cap="11.06">
           <td><span class="ticker">COO</span></td>
           <td>Cooper Companies (The)</td>
@@ -1832,6 +1717,23 @@
           <td>2021-09-03</td>
           <td><span class="pct moderate">-48.2%</span></td>
           <td>$11.1B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Health Care"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="48.2"
+            data-cap="101.5">
+          <td><span class="ticker">MRNA</span></td>
+          <td>Moderna</td>
+          <td>Health Care</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$250.86</td>
+          <td>$484.47</td>
+          <td>2021-08-09</td>
+          <td><span class="pct moderate">-48.2%</span></td>
+          <td>$101.5B</td>
         </tr>
         
         <tr class="moderate"
@@ -1869,15 +1771,15 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Health Care"
-            data-exchange="EURO STOXX 50"
+            data-sector="Pharmaceuticals"
+            data-exchange="DAX"
             data-severity="moderate"
             data-decline="47.2"
             data-cap="54.86">
           <td><span class="ticker">BAYN.DE</span></td>
           <td>Bayer</td>
-          <td>Health Care</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
+          <td>Pharmaceuticals</td>
+          <td><span class="exch-tag">DAX</span></td>
           <td>$55.84</td>
           <td>$105.74</td>
           <td>2015-04-10</td>
@@ -1903,23 +1805,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Financials"
-            data-exchange="EURO STOXX 50"
-            data-severity="moderate"
-            data-decline="47.0"
-            data-cap="55.5">
-          <td><span class="ticker">DBK.DE</span></td>
-          <td>Deutsche Bank</td>
-          <td>Financials</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$30.52</td>
-          <td>$57.62</td>
-          <td>2007-05-11</td>
-          <td><span class="pct moderate">-47.0%</span></td>
-          <td>$55.5B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Information Technology"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -1934,6 +1819,23 @@
           <td>2021-12-10</td>
           <td><span class="pct moderate">-47.0%</span></td>
           <td>$15.3B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Financial Services"
+            data-exchange="DAX"
+            data-severity="moderate"
+            data-decline="47.0"
+            data-cap="55.5">
+          <td><span class="ticker">DBK.DE</span></td>
+          <td>Deutsche Bank</td>
+          <td>Financial Services</td>
+          <td><span class="exch-tag">DAX</span></td>
+          <td>$30.52</td>
+          <td>$57.62</td>
+          <td>2007-05-11</td>
+          <td><span class="pct moderate">-47.0%</span></td>
+          <td>$55.5B</td>
         </tr>
         
         <tr class="moderate"
@@ -2073,23 +1975,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Materials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="45.7"
-            data-cap="15.94">
-          <td><span class="ticker">IP</span></td>
-          <td>International Paper</td>
-          <td>Materials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$30.10</td>
-          <td>$55.47</td>
-          <td>2025-01-24</td>
-          <td><span class="pct moderate">-45.7%</span></td>
-          <td>$15.9B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Financials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -2104,6 +1989,23 @@
           <td>2021-08-31</td>
           <td><span class="pct moderate">-45.7%</span></td>
           <td>$20.3B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Materials"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="45.7"
+            data-cap="15.94">
+          <td><span class="ticker">IP</span></td>
+          <td>International Paper</td>
+          <td>Materials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$30.10</td>
+          <td>$55.47</td>
+          <td>2025-01-24</td>
+          <td><span class="pct moderate">-45.7%</span></td>
+          <td>$15.9B</td>
         </tr>
         
         <tr class="moderate"
@@ -2192,15 +2094,15 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Information Technology"
-            data-exchange="EURO STOXX 50"
+            data-sector="Technology"
+            data-exchange="DAX"
             data-severity="moderate"
             data-decline="44.1"
             data-cap="64.02">
           <td><span class="ticker">IFX.DE</span></td>
           <td>Infineon Technologies</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
+          <td>Technology</td>
+          <td><span class="exch-tag">DAX</span></td>
           <td>$49.22</td>
           <td>$88.00</td>
           <td>2026-06-02</td>
@@ -2226,20 +2128,20 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Consumer Discretionary"
-            data-exchange="EURO STOXX 50"
+            data-sector="Communication Services"
+            data-exchange="S&amp;P 500"
             data-severity="moderate"
-            data-decline="43.9"
-            data-cap="72.07">
-          <td><span class="ticker">PRX.AS</span></td>
-          <td>Prosus</td>
-          <td>Consumer Discretionary</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$34.63</td>
-          <td>$61.72</td>
-          <td>2025-10-08</td>
-          <td><span class="pct moderate">-43.9%</span></td>
-          <td>$72.1B</td>
+            data-decline="43.5"
+            data-cap="97.16">
+          <td><span class="ticker">CMCSA</span></td>
+          <td>Comcast</td>
+          <td>Communication Services</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$27.36</td>
+          <td>$48.42</td>
+          <td>2021-09-02</td>
+          <td><span class="pct moderate">-43.5%</span></td>
+          <td>$97.2B</td>
         </tr>
         
         <tr class="moderate"
@@ -2260,23 +2162,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Communication Services"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="43.5"
-            data-cap="97.16">
-          <td><span class="ticker">CMCSA</span></td>
-          <td>Comcast</td>
-          <td>Communication Services</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$27.36</td>
-          <td>$48.42</td>
-          <td>2021-09-02</td>
-          <td><span class="pct moderate">-43.5%</span></td>
-          <td>$97.2B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Real Estate"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -2294,23 +2179,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Health Care"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="42.9"
-            data-cap="152.24">
-          <td><span class="ticker">PFE</span></td>
-          <td>Pfizer</td>
-          <td>Health Care</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$26.71</td>
-          <td>$46.74</td>
-          <td>2021-12-16</td>
-          <td><span class="pct moderate">-42.9%</span></td>
-          <td>$152.2B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Financials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -2325,6 +2193,23 @@
           <td>2025-01-31</td>
           <td><span class="pct moderate">-42.9%</span></td>
           <td>$84.0B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Health Care"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="42.9"
+            data-cap="152.24">
+          <td><span class="ticker">PFE</span></td>
+          <td>Pfizer</td>
+          <td>Health Care</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$26.71</td>
+          <td>$46.74</td>
+          <td>2021-12-16</td>
+          <td><span class="pct moderate">-42.9%</span></td>
+          <td>$152.2B</td>
         </tr>
         
         <tr class="moderate"
@@ -2349,23 +2234,6 @@
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="42.3"
-            data-cap="41.68">
-          <td><span class="ticker">FIX</span></td>
-          <td>Comfort Systems USA</td>
-          <td>Industrials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$1191.33</td>
-          <td>$2063.66</td>
-          <td>2026-06-22</td>
-          <td><span class="pct moderate">-42.3%</span></td>
-          <td>$41.7B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Industrials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="42.3"
             data-cap="20.26">
           <td><span class="ticker">EFX</span></td>
           <td>Equifax</td>
@@ -2376,6 +2244,23 @@
           <td>2024-09-13</td>
           <td><span class="pct moderate">-42.3%</span></td>
           <td>$20.3B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Industrials"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="42.3"
+            data-cap="41.68">
+          <td><span class="ticker">FIX</span></td>
+          <td>Comfort Systems USA</td>
+          <td>Industrials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$1191.33</td>
+          <td>$2063.66</td>
+          <td>2026-06-22</td>
+          <td><span class="pct moderate">-42.3%</span></td>
+          <td>$41.7B</td>
         </tr>
         
         <tr class="moderate"
@@ -2481,23 +2366,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Industrials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="39.9"
-            data-cap="10.63">
-          <td><span class="ticker">PNR</span></td>
-          <td>Pentair</td>
-          <td>Industrials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$66.57</td>
-          <td>$110.69</td>
-          <td>2025-09-11</td>
-          <td><span class="pct moderate">-39.9%</span></td>
-          <td>$10.6B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Consumer Discretionary"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -2512,6 +2380,23 @@
           <td>2025-08-28</td>
           <td><span class="pct moderate">-39.9%</span></td>
           <td>$18.9B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Industrials"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="39.9"
+            data-cap="10.63">
+          <td><span class="ticker">PNR</span></td>
+          <td>Pentair</td>
+          <td>Industrials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$66.57</td>
+          <td>$110.69</td>
+          <td>2025-09-11</td>
+          <td><span class="pct moderate">-39.9%</span></td>
+          <td>$10.6B</td>
         </tr>
         
         <tr class="moderate"
@@ -2719,23 +2604,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Information Technology"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="36.7"
-            data-cap="16.27">
-          <td><span class="ticker">TYL</span></td>
-          <td>Tyler Technologies</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$409.25</td>
-          <td>$646.74</td>
-          <td>2025-02-13</td>
-          <td><span class="pct moderate">-36.7%</span></td>
-          <td>$16.3B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Industrials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -2750,6 +2618,23 @@
           <td>2026-06-25</td>
           <td><span class="pct moderate">-36.7%</span></td>
           <td>$62.5B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Information Technology"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="36.7"
+            data-cap="16.27">
+          <td><span class="ticker">TYL</span></td>
+          <td>Tyler Technologies</td>
+          <td>Information Technology</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$409.25</td>
+          <td>$646.74</td>
+          <td>2025-02-13</td>
+          <td><span class="pct moderate">-36.7%</span></td>
+          <td>$16.3B</td>
         </tr>
         
         <tr class="moderate"
@@ -2889,15 +2774,15 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Consumer Discretionary"
-            data-exchange="EURO STOXX 50"
+            data-sector="Automotive"
+            data-exchange="DAX"
             data-severity="moderate"
             data-decline="35.2"
             data-cap="35.81">
           <td><span class="ticker">BMW.DE</span></td>
           <td>BMW</td>
-          <td>Consumer Discretionary</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
+          <td>Automotive</td>
+          <td><span class="exch-tag">DAX</span></td>
           <td>$62.70</td>
           <td>$96.83</td>
           <td>2024-04-08</td>
@@ -2923,15 +2808,15 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Consumer Discretionary"
-            data-exchange="EURO STOXX 50"
+            data-sector="Automotive"
+            data-exchange="DAX"
             data-severity="moderate"
             data-decline="34.9"
             data-cap="37.76">
           <td><span class="ticker">MBG.DE</span></td>
           <td>Mercedes-Benz Group</td>
-          <td>Consumer Discretionary</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
+          <td>Automotive</td>
+          <td><span class="exch-tag">DAX</span></td>
           <td>$39.78</td>
           <td>$61.12</td>
           <td>2024-04-08</td>
@@ -3025,23 +2910,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Health Care"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="33.8"
-            data-cap="31.86">
-          <td><span class="ticker">CNC</span></td>
-          <td>Centene Corporation</td>
-          <td>Health Care</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$64.35</td>
-          <td>$97.22</td>
-          <td>2022-08-15</td>
-          <td><span class="pct moderate">-33.8%</span></td>
-          <td>$31.9B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Industrials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -3056,6 +2924,23 @@
           <td>2026-06-09</td>
           <td><span class="pct moderate">-33.8%</span></td>
           <td>$18.6B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Health Care"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="33.8"
+            data-cap="31.86">
+          <td><span class="ticker">CNC</span></td>
+          <td>Centene Corporation</td>
+          <td>Health Care</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$64.35</td>
+          <td>$97.22</td>
+          <td>2022-08-15</td>
+          <td><span class="pct moderate">-33.8%</span></td>
+          <td>$31.9B</td>
         </tr>
         
         <tr class="moderate"
@@ -3229,20 +3114,20 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Health Care"
+            data-sector="Consumer Discretionary"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="31.5"
-            data-cap="10.39">
-          <td><span class="ticker">DVA</span></td>
-          <td>DaVita</td>
-          <td>Health Care</td>
+            data-cap="35.15">
+          <td><span class="ticker">DHI</span></td>
+          <td>D. R. Horton</td>
+          <td>Consumer Discretionary</td>
           <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$165.17</td>
-          <td>$240.96</td>
-          <td>2026-07-29</td>
+          <td>$131.49</td>
+          <td>$191.92</td>
+          <td>2024-09-19</td>
           <td><span class="pct moderate">-31.5%</span></td>
-          <td>$10.4B</td>
+          <td>$35.1B</td>
         </tr>
         
         <tr class="moderate"
@@ -3263,20 +3148,20 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Consumer Discretionary"
+            data-sector="Health Care"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="31.5"
-            data-cap="35.15">
-          <td><span class="ticker">DHI</span></td>
-          <td>D. R. Horton</td>
-          <td>Consumer Discretionary</td>
+            data-cap="10.39">
+          <td><span class="ticker">DVA</span></td>
+          <td>DaVita</td>
+          <td>Health Care</td>
           <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$131.49</td>
-          <td>$191.92</td>
-          <td>2024-09-19</td>
+          <td>$165.17</td>
+          <td>$240.96</td>
+          <td>2026-07-29</td>
           <td><span class="pct moderate">-31.5%</span></td>
-          <td>$35.1B</td>
+          <td>$10.4B</td>
         </tr>
         
         <tr class="moderate"
@@ -3365,6 +3250,23 @@
         </tr>
         
         <tr class="moderate"
+            data-sector="Technology"
+            data-exchange="DAX"
+            data-severity="moderate"
+            data-decline="30.5"
+            data-cap="218.98">
+          <td><span class="ticker">SAP.DE</span></td>
+          <td>SAP</td>
+          <td>Technology</td>
+          <td><span class="exch-tag">DAX</span></td>
+          <td>$189.72</td>
+          <td>$273.15</td>
+          <td>2025-02-13</td>
+          <td><span class="pct moderate">-30.5%</span></td>
+          <td>$219.0B</td>
+        </tr>
+        
+        <tr class="moderate"
             data-sector="Consumer Staples"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -3379,23 +3281,6 @@
           <td>2021-11-16</td>
           <td><span class="pct moderate">-30.5%</span></td>
           <td>$71.5B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Information Technology"
-            data-exchange="EURO STOXX 50"
-            data-severity="moderate"
-            data-decline="30.5"
-            data-cap="218.98">
-          <td><span class="ticker">SAP.DE</span></td>
-          <td>SAP</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$189.72</td>
-          <td>$273.15</td>
-          <td>2025-02-13</td>
-          <td><span class="pct moderate">-30.5%</span></td>
-          <td>$219.0B</td>
         </tr>
         
         <tr class="moderate"
@@ -3607,23 +3492,6 @@
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="29.0"
-            data-cap="17.09">
-          <td><span class="ticker">CHRW</span></td>
-          <td>C.H. Robinson</td>
-          <td>Industrials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$147.33</td>
-          <td>$207.62</td>
-          <td>2026-07-21</td>
-          <td><span class="pct moderate">-29.0%</span></td>
-          <td>$17.1B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Industrials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="29.0"
             data-cap="17.03">
           <td><span class="ticker">LDOS</span></td>
           <td>Leidos</td>
@@ -3634,6 +3502,23 @@
           <td>2025-11-04</td>
           <td><span class="pct moderate">-29.0%</span></td>
           <td>$17.0B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Industrials"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="29.0"
+            data-cap="17.09">
+          <td><span class="ticker">CHRW</span></td>
+          <td>C.H. Robinson</td>
+          <td>Industrials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$147.33</td>
+          <td>$207.62</td>
+          <td>2026-07-21</td>
+          <td><span class="pct moderate">-29.0%</span></td>
+          <td>$17.1B</td>
         </tr>
         
         <tr class="moderate"
@@ -3654,20 +3539,20 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Consumer Staples"
-            data-exchange="EURO STOXX 50"
+            data-sector="Financials"
+            data-exchange="S&amp;P 500"
             data-severity="moderate"
-            data-decline="28.4"
-            data-cap="138.71">
-          <td><span class="ticker">ABI.BR</span></td>
-          <td>Anheuser-Busch InBev</td>
-          <td>Consumer Staples</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$70.44</td>
-          <td>$98.40</td>
-          <td>2015-11-26</td>
-          <td><span class="pct moderate">-28.4%</span></td>
-          <td>$138.7B</td>
+            data-decline="28.2"
+            data-cap="30.12">
+          <td><span class="ticker">ARES</span></td>
+          <td>Ares Management</td>
+          <td>Financials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$132.31</td>
+          <td>$184.38</td>
+          <td>2025-01-31</td>
+          <td><span class="pct moderate">-28.2%</span></td>
+          <td>$30.1B</td>
         </tr>
         
         <tr class="moderate"
@@ -3685,23 +3570,6 @@
           <td>2025-01-22</td>
           <td><span class="pct moderate">-28.2%</span></td>
           <td>$151.9B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Financials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="28.2"
-            data-cap="30.12">
-          <td><span class="ticker">ARES</span></td>
-          <td>Ares Management</td>
-          <td>Financials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$132.31</td>
-          <td>$184.38</td>
-          <td>2025-01-31</td>
-          <td><span class="pct moderate">-28.2%</span></td>
-          <td>$30.1B</td>
         </tr>
         
         <tr class="moderate"
@@ -3858,23 +3726,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Communication Services"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="27.4"
-            data-cap="3555.42">
-          <td><span class="ticker">GOOG</span></td>
-          <td>Alphabet Inc. (Class C)</td>
-          <td>Communication Services</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$289.20</td>
-          <td>$398.23</td>
-          <td>2026-05-13</td>
-          <td><span class="pct moderate">-27.4%</span></td>
-          <td>$3555.4B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Pharmaceuticals"
             data-exchange="DAX"
             data-severity="moderate"
@@ -3896,6 +3747,23 @@
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="27.4"
+            data-cap="3555.42">
+          <td><span class="ticker">GOOG</span></td>
+          <td>Alphabet Inc. (Class C)</td>
+          <td>Communication Services</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$289.20</td>
+          <td>$398.23</td>
+          <td>2026-05-13</td>
+          <td><span class="pct moderate">-27.4%</span></td>
+          <td>$3555.4B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Communication Services"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="27.4"
             data-cap="29.94">
           <td><span class="ticker">ECHO</span></td>
           <td>EchoStar</td>
@@ -3906,6 +3774,23 @@
           <td>2026-05-20</td>
           <td><span class="pct moderate">-27.4%</span></td>
           <td>$29.9B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Energy technology"
+            data-exchange="DAX"
+            data-severity="moderate"
+            data-decline="27.1"
+            data-cap="114.96">
+          <td><span class="ticker">ENR.DE</span></td>
+          <td>Siemens Energy</td>
+          <td>Energy technology</td>
+          <td><span class="exch-tag">DAX</span></td>
+          <td>$136.84</td>
+          <td>$187.62</td>
+          <td>2026-04-24</td>
+          <td><span class="pct moderate">-27.1%</span></td>
+          <td>$115.0B</td>
         </tr>
         
         <tr class="moderate"
@@ -3927,23 +3812,6 @@
         
         <tr class="moderate"
             data-sector="Industrials"
-            data-exchange="EURO STOXX 50"
-            data-severity="moderate"
-            data-decline="27.1"
-            data-cap="114.96">
-          <td><span class="ticker">ENR.DE</span></td>
-          <td>Siemens Energy</td>
-          <td>Industrials</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$136.84</td>
-          <td>$187.62</td>
-          <td>2026-04-24</td>
-          <td><span class="pct moderate">-27.1%</span></td>
-          <td>$115.0B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Industrials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="26.9"
@@ -3957,23 +3825,6 @@
           <td>2026-08-12</td>
           <td><span class="pct moderate">-26.9%</span></td>
           <td>$130.3B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Construction Materials"
-            data-exchange="DAX"
-            data-severity="moderate"
-            data-decline="26.8"
-            data-cap="30.16">
-          <td><span class="ticker">HEI.DE</span></td>
-          <td>Heidelberg Materials</td>
-          <td>Construction Materials</td>
-          <td><span class="exch-tag">DAX</span></td>
-          <td>$171.55</td>
-          <td>$234.32</td>
-          <td>2026-01-27</td>
-          <td><span class="pct moderate">-26.8%</span></td>
-          <td>$30.2B</td>
         </tr>
         
         <tr class="moderate"
@@ -3994,20 +3845,20 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Industrials"
-            data-exchange="EURO STOXX 50"
+            data-sector="Construction Materials"
+            data-exchange="DAX"
             data-severity="moderate"
-            data-decline="26.7"
-            data-cap="35.85">
-          <td><span class="ticker">SGO.PA</span></td>
-          <td>Saint-Gobain</td>
-          <td>Industrials</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$73.66</td>
-          <td>$100.51</td>
-          <td>2025-03-06</td>
-          <td><span class="pct moderate">-26.7%</span></td>
-          <td>$35.9B</td>
+            data-decline="26.8"
+            data-cap="30.16">
+          <td><span class="ticker">HEI.DE</span></td>
+          <td>Heidelberg Materials</td>
+          <td>Construction Materials</td>
+          <td><span class="exch-tag">DAX</span></td>
+          <td>$171.55</td>
+          <td>$234.32</td>
+          <td>2026-01-27</td>
+          <td><span class="pct moderate">-26.8%</span></td>
+          <td>$30.2B</td>
         </tr>
         
         <tr class="moderate"
@@ -4062,23 +3913,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Industrials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="26.2"
-            data-cap="51.16">
-          <td><span class="ticker">LHX</span></td>
-          <td>L3Harris</td>
-          <td>Industrials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$274.75</td>
-          <td>$372.12</td>
-          <td>2026-03-02</td>
-          <td><span class="pct moderate">-26.2%</span></td>
-          <td>$51.2B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Real Estate"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -4093,6 +3927,23 @@
           <td>2021-12-31</td>
           <td><span class="pct moderate">-26.2%</span></td>
           <td>$16.3B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Industrials"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="26.2"
+            data-cap="51.16">
+          <td><span class="ticker">LHX</span></td>
+          <td>L3Harris</td>
+          <td>Industrials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$274.75</td>
+          <td>$372.12</td>
+          <td>2026-03-02</td>
+          <td><span class="pct moderate">-26.2%</span></td>
+          <td>$51.2B</td>
         </tr>
         
         <tr class="moderate"
@@ -4113,20 +3964,20 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Information Technology"
+            data-sector="Industrials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="25.9"
-            data-cap="796.25">
-          <td><span class="ticker">AMD</span></td>
-          <td>Advanced Micro Devices</td>
-          <td>Information Technology</td>
+            data-cap="21.37">
+          <td><span class="ticker">LUV</span></td>
+          <td>Southwest Airlines</td>
+          <td>Industrials</td>
           <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$481.10</td>
-          <td>$649.42</td>
-          <td>2026-10-06</td>
+          <td>$43.65</td>
+          <td>$58.91</td>
+          <td>2018-01-02</td>
           <td><span class="pct moderate">-25.9%</span></td>
-          <td>$796.2B</td>
+          <td>$21.4B</td>
         </tr>
         
         <tr class="moderate"
@@ -4148,36 +3999,19 @@
         
         <tr class="moderate"
             data-sector="Information Technology"
-            data-exchange="EURO STOXX 50"
-            data-severity="moderate"
-            data-decline="25.9"
-            data-cap="490.17">
-          <td><span class="ticker">ASML.AS</span></td>
-          <td>ASML Holding</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$1271.80</td>
-          <td>$1717.03</td>
-          <td>2026-06-30</td>
-          <td><span class="pct moderate">-25.9%</span></td>
-          <td>$490.2B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Industrials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
             data-decline="25.9"
-            data-cap="21.37">
-          <td><span class="ticker">LUV</span></td>
-          <td>Southwest Airlines</td>
-          <td>Industrials</td>
+            data-cap="796.25">
+          <td><span class="ticker">AMD</span></td>
+          <td>Advanced Micro Devices</td>
+          <td>Information Technology</td>
           <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$43.65</td>
-          <td>$58.91</td>
-          <td>2018-01-02</td>
+          <td>$481.10</td>
+          <td>$649.42</td>
+          <td>2026-10-06</td>
           <td><span class="pct moderate">-25.9%</span></td>
-          <td>$21.4B</td>
+          <td>$796.2B</td>
         </tr>
         
         <tr class="moderate"
@@ -4368,23 +4202,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Industrials"
-            data-exchange="EURO STOXX 50"
-            data-severity="moderate"
-            data-decline="24.2"
-            data-cap="138.57">
-          <td><span class="ticker">SU.PA</span></td>
-          <td>Schneider Electric</td>
-          <td>Industrials</td>
-          <td><span class="exch-tag">EURO STOXX 50</span></td>
-          <td>$235.85</td>
-          <td>$311.00</td>
-          <td>2026-08-12</td>
-          <td><span class="pct moderate">-24.2%</span></td>
-          <td>$138.6B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Consumer Staples"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -4419,23 +4236,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Consumer Discretionary"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="23.8"
-            data-cap="61.62">
-          <td><span class="ticker">ROST</span></td>
-          <td>Ross Stores</td>
-          <td>Consumer Discretionary</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$193.74</td>
-          <td>$254.16</td>
-          <td>2026-08-07</td>
-          <td><span class="pct moderate">-23.8%</span></td>
-          <td>$61.6B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="E-Commerce"
             data-exchange="DAX"
             data-severity="moderate"
@@ -4450,6 +4250,23 @@
           <td>2025-07-24</td>
           <td><span class="pct moderate">-23.8%</span></td>
           <td>$6.1B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Consumer Discretionary"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="23.8"
+            data-cap="61.62">
+          <td><span class="ticker">ROST</span></td>
+          <td>Ross Stores</td>
+          <td>Consumer Discretionary</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$193.74</td>
+          <td>$254.16</td>
+          <td>2026-08-07</td>
+          <td><span class="pct moderate">-23.8%</span></td>
+          <td>$61.6B</td>
         </tr>
         
         <tr class="moderate"
@@ -4555,6 +4372,23 @@
         </tr>
         
         <tr class="moderate"
+            data-sector="Financials"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="22.8"
+            data-cap="19.19">
+          <td><span class="ticker">KEY</span></td>
+          <td>KeyCorp</td>
+          <td>Financials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$18.17</td>
+          <td>$23.52</td>
+          <td>2026-07-16</td>
+          <td><span class="pct moderate">-22.8%</span></td>
+          <td>$19.2B</td>
+        </tr>
+        
+        <tr class="moderate"
             data-sector="Information Technology"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -4575,23 +4409,6 @@
             data-sector="Financials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
-            data-decline="22.8"
-            data-cap="19.19">
-          <td><span class="ticker">KEY</span></td>
-          <td>KeyCorp</td>
-          <td>Financials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$18.17</td>
-          <td>$23.52</td>
-          <td>2026-07-16</td>
-          <td><span class="pct moderate">-22.8%</span></td>
-          <td>$19.2B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Financials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
             data-decline="22.6"
             data-cap="20.84">
           <td><span class="ticker">RF</span></td>
@@ -4603,23 +4420,6 @@
           <td>2026-07-16</td>
           <td><span class="pct moderate">-22.6%</span></td>
           <td>$20.8B</td>
-        </tr>
-        
-        <tr class="moderate"
-            data-sector="Consumer Discretionary"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="22.3"
-            data-cap="123.09">
-          <td><span class="ticker">LOW</span></td>
-          <td>Lowe&#39;s</td>
-          <td>Consumer Discretionary</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$219.40</td>
-          <td>$282.47</td>
-          <td>2026-02-13</td>
-          <td><span class="pct moderate">-22.3%</span></td>
-          <td>$123.1B</td>
         </tr>
         
         <tr class="moderate"
@@ -4637,6 +4437,23 @@
           <td>2022-06-06</td>
           <td><span class="pct moderate">-22.3%</span></td>
           <td>$19.1B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Consumer Discretionary"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="22.3"
+            data-cap="123.09">
+          <td><span class="ticker">LOW</span></td>
+          <td>Lowe&#39;s</td>
+          <td>Consumer Discretionary</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$219.40</td>
+          <td>$282.47</td>
+          <td>2026-02-13</td>
+          <td><span class="pct moderate">-22.3%</span></td>
+          <td>$123.1B</td>
         </tr>
         
         <tr class="moderate"
@@ -4742,23 +4559,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Information Technology"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="21.0"
-            data-cap="40.32">
-          <td><span class="ticker">OKTA</span></td>
-          <td>Okta, Inc.</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$230.47</td>
-          <td>$291.78</td>
-          <td>2021-02-12</td>
-          <td><span class="pct moderate">-21.0%</span></td>
-          <td>$40.3B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Consumer Discretionary"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -4773,6 +4573,23 @@
           <td>2026-11-04</td>
           <td><span class="pct moderate">-21.0%</span></td>
           <td>$43.3B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Information Technology"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="21.0"
+            data-cap="40.32">
+          <td><span class="ticker">OKTA</span></td>
+          <td>Okta, Inc.</td>
+          <td>Information Technology</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$230.47</td>
+          <td>$291.78</td>
+          <td>2021-02-12</td>
+          <td><span class="pct moderate">-21.0%</span></td>
+          <td>$40.3B</td>
         </tr>
         
         <tr class="moderate"
@@ -4793,23 +4610,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Information Technology"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="20.7"
-            data-cap="52.41">
-          <td><span class="ticker">KEYS</span></td>
-          <td>Keysight Technologies</td>
-          <td>Information Technology</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$307.63</td>
-          <td>$388.03</td>
-          <td>2026-10-06</td>
-          <td><span class="pct moderate">-20.7%</span></td>
-          <td>$52.4B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Industrials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -4824,6 +4624,23 @@
           <td>2026-06-25</td>
           <td><span class="pct moderate">-20.7%</span></td>
           <td>$87.0B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Information Technology"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="20.7"
+            data-cap="52.41">
+          <td><span class="ticker">KEYS</span></td>
+          <td>Keysight Technologies</td>
+          <td>Information Technology</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$307.63</td>
+          <td>$388.03</td>
+          <td>2026-10-06</td>
+          <td><span class="pct moderate">-20.7%</span></td>
+          <td>$52.4B</td>
         </tr>
         
         <tr class="moderate"
@@ -4878,23 +4695,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Financials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="20.3"
-            data-cap="80.55">
-          <td><span class="ticker">PNC</span></td>
-          <td>PNC Financial Services</td>
-          <td>Financials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$203.00</td>
-          <td>$254.63</td>
-          <td>2026-08-14</td>
-          <td><span class="pct moderate">-20.3%</span></td>
-          <td>$80.5B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Industrials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -4909,6 +4709,23 @@
           <td>2026-07-28</td>
           <td><span class="pct moderate">-20.3%</span></td>
           <td>$56.6B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Financials"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="20.3"
+            data-cap="80.55">
+          <td><span class="ticker">PNC</span></td>
+          <td>PNC Financial Services</td>
+          <td>Financials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$203.00</td>
+          <td>$254.63</td>
+          <td>2026-08-14</td>
+          <td><span class="pct moderate">-20.3%</span></td>
+          <td>$80.5B</td>
         </tr>
         
         <tr class="moderate"
@@ -4946,23 +4763,6 @@
         </tr>
         
         <tr class="moderate"
-            data-sector="Financials"
-            data-exchange="S&amp;P 500"
-            data-severity="moderate"
-            data-decline="20.1"
-            data-cap="11.06">
-          <td><span class="ticker">JKHY</span></td>
-          <td>Jack Henry &amp; Associates</td>
-          <td>Financials</td>
-          <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$158.80</td>
-          <td>$198.74</td>
-          <td>2022-08-05</td>
-          <td><span class="pct moderate">-20.1%</span></td>
-          <td>$11.1B</td>
-        </tr>
-        
-        <tr class="moderate"
             data-sector="Materials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
@@ -4983,17 +4783,17 @@
             data-sector="Financials"
             data-exchange="S&amp;P 500"
             data-severity="moderate"
-            data-decline="20.0"
-            data-cap="51.36">
-          <td><span class="ticker">TFC</span></td>
-          <td>Truist Financial</td>
+            data-decline="20.1"
+            data-cap="11.06">
+          <td><span class="ticker">JKHY</span></td>
+          <td>Jack Henry &amp; Associates</td>
           <td>Financials</td>
           <td><span class="exch-tag">S&amp;P 500</span></td>
-          <td>$42.85</td>
-          <td>$53.57</td>
-          <td>2026-02-06</td>
-          <td><span class="pct moderate">-20.0%</span></td>
-          <td>$51.4B</td>
+          <td>$158.80</td>
+          <td>$198.74</td>
+          <td>2022-08-05</td>
+          <td><span class="pct moderate">-20.1%</span></td>
+          <td>$11.1B</td>
         </tr>
         
         <tr class="moderate"
@@ -5011,6 +4811,23 @@
           <td>2021-11-22</td>
           <td><span class="pct moderate">-20.0%</span></td>
           <td>$13.1B</td>
+        </tr>
+        
+        <tr class="moderate"
+            data-sector="Financials"
+            data-exchange="S&amp;P 500"
+            data-severity="moderate"
+            data-decline="20.0"
+            data-cap="51.36">
+          <td><span class="ticker">TFC</span></td>
+          <td>Truist Financial</td>
+          <td>Financials</td>
+          <td><span class="exch-tag">S&amp;P 500</span></td>
+          <td>$42.85</td>
+          <td>$53.57</td>
+          <td>2026-02-06</td>
+          <td><span class="pct moderate">-20.0%</span></td>
+          <td>$51.4B</td>
         </tr>
         
       
